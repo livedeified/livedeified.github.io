@@ -8,11 +8,15 @@
   const glassDrawer = document.getElementById('behind-the-glass');
 
   if (glassToggle && glassDrawer) {
+    const labelSpan = glassToggle.querySelector('.threshold-btn-text');
     glassToggle.addEventListener('click', () => {
       const expanded = glassToggle.getAttribute('aria-expanded') === 'true';
       const next = !expanded;
       glassToggle.setAttribute('aria-expanded', String(next));
       glassDrawer.hidden = !next;
+      if (labelSpan) {
+        labelSpan.textContent = next ? 'Hide 20-second example' : 'Try the 20-second example';
+      }
       if (next) {
         glassDrawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
@@ -126,7 +130,7 @@
       numeral: 'III',
       eyebrow: 'Margin Note III · Humility',
       title: 'On Unknowns',
-      clue: 'Step behind the glass and look near the bottom corner.',
+      clue: 'Look near the bottom corner of Section III, beneath the fictional example.',
       paragraphs: [
         'Most modern software is rewarded for always having an answer ready. A thoughtful biography has to be brave enough to leave white space on the page.',
         'Sometimes the truest thing a reflection can say is simply: “That wasn’t told to me, and I won’t invent it for you.”'
@@ -138,9 +142,9 @@
       title: 'How This Page Is Built',
       clue: 'A small solar mark rests quietly at the very foot of the page.',
       paragraphs: [
-        'This site is plain static ink: no tracking scripts, no cookies, no persistent storage, and no live AI listening behind the curtain. The homepage keeps everything in memory only; the fictional Founders Pilot uses temporary browser tab storage (sessionStorage) solely for your scripted choices until you click Reset or close the tab.',
+        'This site is plain static ink with self-hosted fonts: zero third-party network requests, zero tracking scripts, zero cookies, no persistent storage, and no live AI listening behind the curtain. The homepage keeps everything in memory only; the fictional Founders Pilot uses temporary browser tab storage (sessionStorage) solely for your scripted choices until you click Reset or close the tab.',
         'Everything personal—private notes, working interviews, and anything prepared later for family—lives strictly apart from this public doorway.',
-        'Last updated: December 26, 2026 — Added the fictional Founders Pilot walkthrough at /founders/ and refined navigation and accessibility.'
+        'Last updated: December 26, 2026 — Self-hosted fonts, added About/Privacy/FAQ pages, and refined readability and mobile navigation.'
       ]
     }
   };

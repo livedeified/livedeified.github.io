@@ -35,9 +35,7 @@
     }
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -45,14 +43,14 @@
 
   <div class="ambient-glow" aria-hidden="true"></div>
 
-  <main id="main-content" class="page-shell">
+  <nav class="site-nav" aria-label="Page sections">
+    <a href="#essay">Essay</a>
+    <a href="#principles">Principles</a>
+    <a href="#demo">Demo</a>
+    <a class="site-nav-pilot" href="/founders/">Founders Pilot</a>
+  </nav>
 
-    <nav class="site-nav" aria-label="Page sections">
-      <a href="#essay">Essay</a>
-      <a href="#principles">Principles</a>
-      <a href="#demo">Demo</a>
-      <a class="site-nav-pilot" href="/founders/">Founders Pilot</a>
-    </nav>
+  <main id="main-content" class="page-shell">
 
     <!-- ============================================================
          HERO — Familiarity (0–15 seconds)
@@ -117,11 +115,11 @@
 
       <div class="hero-cta-wrap">
         <a class="hero-cta" href="/founders/">
-          <span>Try the Founders Pilot</span>
+          <span>Try the 3-minute walkthrough</span>
           <span class="hero-cta-arrow" aria-hidden="true">→</span>
         </a>
         <p class="hero-cta-note">
-          Short fictional walkthrough with Kit · Review a sourced story &amp; grounded twin recall · No sign-in, nothing stored
+          Founders Pilot · 5 short fictional steps with Kit · No sign-in, nothing stored
         </p>
       </div>
 
@@ -230,65 +228,64 @@
         <h2 id="section-craft">How the Craft Works</h2>
       </div>
 
+      <p class="drawer-lead">
+        There is no single magic prompt behind this. Most of the work is quiet editorial discipline—separating raw conversation, tentative interpretation, and what a human has actually confirmed.
+      </p>
+
+      <ol class="craft-steps">
+        <li class="craft-step">
+          <span class="step-index">1</span>
+          <div>
+            <h3>Unrushed conversations</h3>
+            <p>
+              Instead of staring at a blank page trying to write a memoir all at once, a quiet behind-the-scenes AI interviewer asks one thoughtful question at a time—taking rough notes in pencil and saving tangents for later.
+            </p>
+          </div>
+        </li>
+        <li class="craft-step">
+          <span class="step-index">2</span>
+          <div>
+            <h3>Human review before memory</h3>
+            <p>
+              Nothing an AI infers becomes fact on its own. Every proposed note waits to be read, edited, corrected, or discarded before it can inform a future question or chapter.
+            </p>
+          </div>
+        </li>
+        <li class="craft-step">
+          <span class="step-index">3</span>
+          <div>
+            <h3>Plain text built to outlast platforms</h3>
+            <p>
+              What survives review is stored as ordinary, readable text—not locked inside one company’s app. Private personal notes stay strictly separated from anything ever prepared to share with family.
+            </p>
+          </div>
+        </li>
+      </ol>
+
       <div class="threshold-invite">
-        <div class="threshold-rule" aria-hidden="true"></div>
         <button
           type="button"
           id="glass-toggle"
           class="threshold-btn"
-          aria-expanded="false"
+          aria-expanded="true"
           aria-controls="behind-the-glass"
         >
           <span class="threshold-btn-glyph" aria-hidden="true">◇</span>
-          <span class="threshold-btn-text">Look behind the glass</span>
+          <span class="threshold-btn-text">Hide 20-second example</span>
           <span class="threshold-btn-arrow" aria-hidden="true">↓</span>
         </button>
         <p class="threshold-caption">
-          How the craft works in plain English, plus a 20-second fictional example.
+          A short fictional example—runs locally, nothing saved.
         </p>
       </div>
 
-      <div id="behind-the-glass" class="glass-drawer" hidden>
+      <div id="behind-the-glass" class="glass-drawer">
         <div class="glass-drawer-inner">
-          <p class="drawer-lead">
-            There is no single magic prompt behind this. Most of the work is quiet editorial discipline—separating raw conversation, tentative interpretation, and what a human has actually confirmed.
-          </p>
-
-          <ol class="craft-steps">
-            <li class="craft-step">
-              <span class="step-index">1</span>
-              <div>
-                <h4>Unrushed conversations</h4>
-                <p>
-                  Instead of staring at a blank page trying to write a memoir all at once, a quiet behind-the-scenes AI interviewer asks one thoughtful question at a time—taking rough notes in pencil and saving tangents for later.
-                </p>
-              </div>
-            </li>
-            <li class="craft-step">
-              <span class="step-index">2</span>
-              <div>
-                <h4>Human review before memory</h4>
-                <p>
-                  Nothing an AI infers becomes fact on its own. Every proposed note waits to be read, edited, corrected, or discarded before it can inform a future question or chapter.
-                </p>
-              </div>
-            </li>
-            <li class="craft-step">
-              <span class="step-index">3</span>
-              <div>
-                <h4>Plain text built to outlast platforms</h4>
-                <p>
-                  What survives review is stored as ordinary, readable text—not locked inside one company’s app. Private personal notes stay strictly separated from anything ever prepared to share with family.
-                </p>
-              </div>
-            </li>
-          </ol>
-
           <!-- Self-contained fictional interactive example (zero backend / zero API / zero saved data) -->
           <div class="demo-card" aria-labelledby="demo-title">
             <div class="demo-header">
               <span class="demo-eyebrow">Fictional example · Runs locally · Nothing saved</span>
-              <h4 id="demo-title">Catch a Misunderstanding</h4>
+              <h3 id="demo-title">Catch a Misunderstanding</h3>
               <p class="demo-intro">
                 Accuracy isn’t about getting the first guess right—it’s about what happens the moment you say, <em>“No, that’s not quite what I meant.”</em>
               </p>
@@ -343,7 +340,7 @@
           </div>
 
           <div class="drawer-foot">
-            <span class="drawer-foot-note">This page uses static text only—no live AI sits behind this site. <a class="inline-founders-link" href="/founders/">Try the Founders Pilot — short fictional walkthrough (no sign-in, nothing stored) →</a></span>
+            <span class="drawer-foot-note">This page uses static text only—no live AI sits behind this site. <a class="inline-founders-link" href="/founders/">Try the 3-minute walkthrough — no sign-in, nothing stored →</a></span>
             <button
               type="button"
               class="sigil-trigger drawer-sigil"
@@ -381,8 +378,18 @@
         <p class="closing-question">
           If you had a quiet way to preserve not just what you did, but how you reasoned—what would you want to keep? And what do you wish you could still ask the people you love?
         </p>
+
+        <p class="closing-reply">
+          If you’d like to answer one of those questions—or ask about trying a real session later—write to me at <a class="inline-founders-link" href="mailto:livedeified@gmail.com?subject=Live%20Deified">livedeified@gmail.com</a>.
+        </p>
       </div>
     </section>
+
+    <noscript>
+      <div class="noscript-note">
+        <strong>Reading without JavaScript:</strong> This essay works completely without scripts. In the interactive example above, a fictional speaker says they enjoyed showing a neighbor how to fix an old radio; the listener guesses they enjoy repairing electronics. Correcting that guess (“The part I loved was teaching”) changes the next question, while rejecting it leaves zero record behind.
+      </div>
+    </noscript>
 
     <!-- ============================================================
          FOOTER & COLOPHON
@@ -397,8 +404,14 @@
         <p class="footer-boundary">
           Public overview only. Private notes, working tools, and future family editions remain strictly separate from this site.
         </p>
+        <nav class="footer-nav" aria-label="Site information">
+          <a href="/about/">About</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/founders/">Founders Pilot</a>
+        </nav>
         <p class="footer-founders-wrap">
-          <a class="footer-founders-link" href="/founders/">Try the Founders Pilot — short fictional walkthrough (no sign-in, nothing stored) →</a>
+          <a class="footer-founders-link" href="/founders/">Try the 3-minute walkthrough — no sign-in, nothing stored →</a>
         </p>
         <div class="footer-sigil-wrap">
           <button
