@@ -108,7 +108,7 @@ body {
   width: 100%;
   max-width: 54rem;
   margin: 0 auto;
-  padding: clamp(1rem, 2.5vw, 1.85rem) clamp(1.25rem, 4vw, 2.5rem) 4rem;
+  padding: clamp(0.6rem, 1.8vw, 1.25rem) clamp(1.25rem, 4vw, 2.5rem) 4rem;
 }
 
 /* ==========================================================================
@@ -159,7 +159,7 @@ body {
 .hero {
   position: relative;
   text-align: center;
-  padding: clamp(0.85rem, 2.4vw, 1.65rem) 0 clamp(2.5rem, 5.5vw, 4rem);
+  padding: clamp(0.5rem, 1.6vw, 1rem) 0 clamp(2.5rem, 5.5vw, 4rem);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -187,7 +187,7 @@ body {
   z-index: 1;
   width: 100%;
   max-width: 34rem;
-  margin: clamp(0.4rem, 1.5vw, 0.9rem) auto clamp(1.4rem, 3vw, 2.15rem);
+  margin: clamp(0.25rem, 1vw, 0.55rem) auto clamp(1rem, 2vw, 1.45rem);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -356,10 +356,10 @@ body {
 .hero-subhead {
   font-size: clamp(1.02rem, 1.8vw, 1.12rem);
   font-weight: 400;
-  line-height: 1.66;
+  line-height: 1.58;
   color: var(--ink-soft);
   max-width: 40rem;
-  margin: 0 0 1.4rem;
+  margin: 0 0 1.1rem;
   text-wrap: balance;
 }
 
@@ -1450,12 +1450,22 @@ body {
   font-size: 1.42rem;
 }
 
-.inline-founders-link,
-.footer-founders-link {
+.inline-founders-link {
   color: var(--brass);
   text-decoration: none;
   border-bottom: 1px solid rgba(200, 155, 94, 0.35);
   padding-bottom: 1px;
+  transition: color 220ms var(--ease-calm), border-color 220ms var(--ease-calm);
+}
+
+.footer-founders-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--brass);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200, 155, 94, 0.35);
+  padding: 0 0.25rem;
   transition: color 220ms var(--ease-calm), border-color 220ms var(--ease-calm);
 }
 
