@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Founders Pilot — Live Deified (Fictional Walkthrough)</title>
+  <meta name="description" content="Interactive fictional walkthrough of Live Deified: talk with Kit, correct a memory, build a sourced My Story passage, and test grounded twin recall with separate permissions. Zero data collected.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#11100e">
+  <link rel="canonical" href="https://livedeified.com/founders/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Live Deified">
+  <meta property="og:url" content="https://livedeified.com/founders/">
+  <meta property="og:title" content="Founders Pilot — Live Deified (Fictional Walkthrough)">
+  <meta property="og:description" content="Try a resettable, completely fictional walkthrough with Kit. Zero sign-in, zero personal inputs, zero tracking.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Founders Pilot — Live Deified (Fictional Walkthrough)">
+  <meta name="twitter:description" content="Try a resettable, completely fictional walkthrough with Kit. Zero sign-in, zero personal inputs, zero tracking.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="founders.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-workspace">Skip to walkthrough</a>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="/">← Live Deified</a>
+      <div class="topbar-badges">
+        <span class="fictional-pill" role="note">Fictional walkthrough · Character: Mara</span>
+        <span class="local-pill">Static · Nothing sent to any server</span>
+      </div>
+      <button type="button" id="btn-global-reset" class="btn-reset">↺ Reset walkthrough</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- Hero Intro -->
+    <section class="intro-banner" aria-labelledby="pilot-title">
+      <p class="eyebrow">Live Deified · Founders Pilot Preview · Deterministic Scripted Demo</p>
+      <h1 id="pilot-title">Meet Kit — a fictional first visit</h1>
+      <p class="intro-copy">
+        Everything on this page is invented for a fictional character named <strong>Mara</strong>. Click through scripted choices to see how Kit helps turn a brief conversation into a sourced first-person passage, corrects mistakes cleanly, and keeps autobiography, twin recall, and sharing approvals strictly separate.
+      </p>
+
+      <!-- Truthful Copper Switch + Privacy Ribbon -->
+      <div class="status-strip" role="region" aria-label="Simulation and recording status">
+        <div class="switch-card">
+          <span class="switch-dot is-open" aria-hidden="true"></span>
+          <div>
+            <span class="switch-label">Copper switch · OPEN · Text only</span>
+            <span class="switch-sub">No microphone, no recording, no live AI, no accounts.</span>
+          </div>
+        </div>
+        <div class="switch-card">
+          <span class="switch-dot is-local" aria-hidden="true"></span>
+          <div>
+            <span class="switch-label">Local tab state only</span>
+            <span class="switch-sub">Temporary fictional choices stay in this tab’s sessionStorage until reset.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 15-Minute Visit Design Budget -->
+      <div class="budget-strip" aria-label="Planned 15-minute first visit design budget">
+        <div class="budget-head">
+          <span class="budget-title">Planned 15-minute visit budget</span>
+          <span id="budget-current" class="budget-current">Min 0–1 · Choose your starting route</span>
+        </div>
+        <div class="budget-bars">
+          <div class="budget-seg seg-1"><span>0–1m</span><small>Route</small></div>
+          <div class="budget-seg seg-2"><span>1–5m</span><small>Optional intro</small></div>
+          <div class="budget-seg seg-3"><span>5–11m</span><small>Story w/ Kit</small></div>
+          <div class="budget-seg seg-4"><span>11–15m</span><small>Review &amp; consent</small></div>
+        </div>
+        <p class="budget-note">Design target only — human completion timing has not yet been measured in a live pilot.</p>
+      </div>
+    </section>
+
+    <!-- Primary Workspace Tabs -->
+    <nav class="tab-nav" aria-label="Founders Pilot workspace sections">
+      <div class="tab-list" role="tablist">
+        <button type="button" role="tab" class="tab-btn" id="tab-visit" data-tab="visit" aria-selected="true" aria-controls="panel-visit">
+          <span class="tab-num">01</span> Visit with Kit
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-review" data-tab="review" aria-selected="false" aria-controls="panel-review">
+          <span class="tab-num">02</span> Evidence Review
+          <span class="tab-count" id="review-badge">0</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-story" data-tab="story" aria-selected="false" aria-controls="panel-story">
+          <span class="tab-num">03</span> My Story
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-twin" data-tab="twin" aria-selected="false" aria-controls="panel-twin">
+          <span class="tab-num">04</span> Twin &amp; Understanding
+        </button>
+        <button type="button" role="tab" class="tab-btn" id="tab-lab" data-tab="lab" aria-selected="false" aria-controls="panel-lab">
+          <span class="tab-num">05</span> Quality &amp; Roles
+        </button>
+      </div>
+    </nav>
+
+    <!-- Live Status Line -->
+    <div id="live-status" class="status-toast" role="status" aria-live="polite">
+      Fictional walkthrough ready. Zero data leaves this browser tab.
+    </div>
+
+    <main id="main-workspace" class="workspace">
+      <!-- PANEL 1: VISIT WITH KIT -->
+      <section id="panel-visit" role="tabpanel" aria-labelledby="tab-visit" class="panel">
+        <div id="visit-root"></div>
+      </section>
+
+      <!-- PANEL 2: EVIDENCE REVIEW -->
+      <section id="panel-review" role="tabpanel" aria-labelledby="tab-review" class="panel" hidden>
+        <div id="review-root"></div>
+      </section>
+
+      <!-- PANEL 3: MY STORY -->
+      <section id="panel-story" role="tabpanel" aria-labelledby="tab-story" class="panel" hidden>
+        <div id="story-root"></div>
+      </section>
+
+      <!-- PANEL 4: TWIN & UNDERSTANDING -->
+      <section id="panel-twin" role="tabpanel" aria-labelledby="tab-twin" class="panel" hidden>
+        <div id="twin-root"></div>
+      </section>
+
+      <!-- PANEL 5: QUALITY & ROLES LAB -->
+      <section id="panel-lab" role="tabpanel" aria-labelledby="tab-lab" class="panel" hidden>
+        <div id="lab-root"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p class="footer-strong">Fictional preview only · Live Deified Founders Pilot</p>
+      <p class="footer-note">
+        No personal information is requested or accepted here. No accounts, cookies, analytics, external model calls, or connections to any private archive exist on this page.
+      </p>
+      <p class="footer-links">
+        <a href="/">← Back to livedeified.com</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
