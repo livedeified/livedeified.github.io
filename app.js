@@ -138,8 +138,9 @@
       title: 'How This Page Is Built',
       clue: 'A small solar mark rests quietly at the very foot of the page.',
       paragraphs: [
-        'This preview is plain static ink: no tracking scripts, no cookies, no persistent browser storage, and no live AI listening behind the curtain.',
-        'Everything personal—private notes, working interviews, and anything prepared later for family—lives strictly apart from this public doorway.'
+        'This site is plain static ink: no tracking scripts, no cookies, no persistent storage, and no live AI listening behind the curtain. The homepage keeps everything in memory only; the fictional Founders Pilot uses temporary browser tab storage (sessionStorage) solely for your scripted choices until you click Reset or close the tab.',
+        'Everything personal—private notes, working interviews, and anything prepared later for family—lives strictly apart from this public doorway.',
+        'Last updated: December 26, 2026 — Added the fictional Founders Pilot walkthrough at /founders/ and refined navigation and accessibility.'
       ]
     }
   };

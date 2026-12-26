@@ -13,9 +13,14 @@
   <meta property="og:url" content="https://livedeified.com/founders/">
   <meta property="og:title" content="Founders Pilot — Live Deified (Fictional Walkthrough)">
   <meta property="og:description" content="Try a resettable, completely fictional walkthrough with Kit. Zero sign-in, zero personal inputs, zero tracking.">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://livedeified.com/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Live Deified — concentric astrolabe rings and the reflection wordmark on warm obsidian charcoal.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Founders Pilot — Live Deified (Fictional Walkthrough)">
   <meta name="twitter:description" content="Try a resettable, completely fictional walkthrough with Kit. Zero sign-in, zero personal inputs, zero tracking.">
+  <meta name="twitter:image" content="https://livedeified.com/og-card.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +39,13 @@
         <span class="fictional-pill" role="note">Fictional walkthrough · Character: Mara</span>
         <span class="local-pill">Static · Nothing sent to any server</span>
       </div>
-      <button type="button" id="btn-global-reset" class="btn-reset">↺ Reset walkthrough</button>
+      <button type="button" id="btn-global-reset" class="btn-reset">
+        <svg class="icon-reset" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 8a5 5 0 1 0 1.4-3.48L3 6"/>
+          <path d="M3 2.75V6h3.25"/>
+        </svg>
+        <span>Reset walkthrough</span>
+      </button>
     </div>
   </header>
 
@@ -60,7 +71,7 @@
           <span class="switch-dot is-local" aria-hidden="true"></span>
           <div>
             <span class="switch-label">Local tab state only</span>
-            <span class="switch-sub">Temporary fictional choices stay in this tab’s sessionStorage until reset.</span>
+            <span class="switch-sub">No tracking scripts, cookies, or persistent storage. Temporary fictional choices stay in this tab’s sessionStorage only until you click Reset or close the tab.</span>
           </div>
         </div>
       </div>

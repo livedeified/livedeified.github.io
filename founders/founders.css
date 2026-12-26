@@ -148,6 +148,9 @@ body {
 
 .btn-reset {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   background: transparent;
   color: var(--ink-soft);
   border: 1px solid rgba(239, 234, 224, 0.2);
@@ -159,6 +162,11 @@ body {
   letter-spacing: 0.04em;
   cursor: pointer;
   transition: border-color 180ms var(--ease), color 180ms var(--ease), background 180ms var(--ease);
+}
+
+.icon-reset {
+  display: inline-block;
+  flex-shrink: 0;
 }
 .btn-reset:hover {
   border-color: var(--terracotta);
@@ -421,6 +429,19 @@ h1 {
   flex-wrap: wrap;
   gap: 0.6rem;
   margin-top: 0.9rem;
+}
+
+.quality-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .quality-mode-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .btn {

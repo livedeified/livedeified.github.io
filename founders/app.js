@@ -75,6 +75,28 @@ function resetAll() {
   if (firstTab) firstTab.focus();
 }
 
+function makeResetIcon() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('class', 'icon-reset');
+  svg.setAttribute('viewBox', '0 0 16 16');
+  svg.setAttribute('width', '14');
+  svg.setAttribute('height', '14');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '1.5');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+
+  const p1 = document.createElementNS(ns, 'path');
+  p1.setAttribute('d', 'M3 8a5 5 0 1 0 1.4-3.48L3 6');
+  const p2 = document.createElementNS(ns, 'path');
+  p2.setAttribute('d', 'M3 2.75V6h3.25');
+  svg.append(p1, p2);
+  return svg;
+}
+
 function el(tag, attrs = {}, children = []) {
   const node = document.createElement(tag);
   for (const [key, val] of Object.entries(attrs)) {
@@ -209,6 +231,15 @@ function renderVisitPanel() {
             ])
           ])
         ])
+      ]),
+      el('div', { className: 'next-step-bar' }, [
+        el('span', { text: 'Prefer to browse the evidence controls first? Jump ahead without scrolling.' }),
+        el('button', {
+          type: 'button',
+          className: 'btn btn-primary',
+          text: 'Go to 02 · Evidence Review →',
+          onClick: () => switchTab('review')
+        })
       ])
     );
     root.replaceChildren(...nodes);
@@ -247,6 +278,15 @@ function renderVisitPanel() {
             onClick: () => update(stopIntroEarly(state))
           })
         ])
+      ]),
+      el('div', { className: 'next-step-bar' }, [
+        el('span', { text: 'You can inspect claims and default-OFF permissions anytime.' }),
+        el('button', {
+          type: 'button',
+          className: 'btn btn-primary',
+          text: 'Go to 02 · Evidence Review →',
+          onClick: () => switchTab('review')
+        })
       ])
     );
     root.replaceChildren(...nodes);
@@ -972,7 +1012,7 @@ function renderLabPanel() {
       el('span', { className: 'section-kicker', text: 'Scenario C · Independent quality checks' }),
       el('h2', { text: 'Factual Support vs. Author Voice' }),
       el('p', { text: 'A rewrite can be factually supported and still erase the author’s voice. A sentence can sound natural and still invent a street name, date, or causal link. These checks score independently.' }),
-      el('div', { className: 'btn-row' },
+      el('div', { className: 'quality-mode-grid' },
         modes.map((m) =>
           el('button', {
             type: 'button',
@@ -1039,12 +1079,22 @@ function renderLabPanel() {
 
     el('div', { className: 'next-step-bar' }, [
       el('span', { text: 'Finished exploring? Reset clears all temporary fictional choices in this tab immediately.' }),
-      el('button', {
-        type: 'button',
-        className: 'btn btn-danger',
-        text: '↺ Reset walkthrough',
-        onClick: resetAll
-      })
+      el('div', { className: 'btn-row', style: 'margin-top:0' }, [
+        el('button', {
+          type: 'button',
+          className: 'btn btn-subtle',
+          text: '← Back to 01 · Visit with Kit',
+          onClick: () => switchTab('visit')
+        }),
+        el('button', {
+          type: 'button',
+          className: 'btn btn-danger',
+          onClick: resetAll
+        }, [
+          makeResetIcon(),
+          'Reset walkthrough'
+        ])
+      ])
     ])
   ];
 

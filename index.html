@@ -13,9 +13,14 @@
   <meta property="og:url" content="https://livedeified.com/">
   <meta property="og:title" content="Live Deified — An Ongoing Personal Experiment">
   <meta property="og:description" content="We leave behind photos, objects, and dates. Almost never the way we actually thought.">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://livedeified.com/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Live Deified — concentric astrolabe rings and the reflection wordmark on warm obsidian charcoal.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Live Deified — An Ongoing Personal Experiment">
   <meta name="twitter:description" content="We leave behind photos, objects, and dates. Almost never the way we actually thought.">
+  <meta name="twitter:image" content="https://livedeified.com/og-card.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <script type="application/ld+json">
   {
@@ -41,6 +46,13 @@
   <div class="ambient-glow" aria-hidden="true"></div>
 
   <main id="main-content" class="page-shell">
+
+    <nav class="site-nav" aria-label="Page sections">
+      <a href="#essay">Essay</a>
+      <a href="#principles">Principles</a>
+      <a href="#demo">Demo</a>
+      <a class="site-nav-pilot" href="/founders/">Founders Pilot</a>
+    </nav>
 
     <!-- ============================================================
          HERO — Familiarity (0–15 seconds)
@@ -78,7 +90,7 @@
                 class="sigil-trigger axis-sigil"
                 data-note="mirror"
                 aria-label="Inspect quiet note on mirrors and seams"
-                title="◈"
+                title="Margin note I · Mirrors &amp; seams"
               >
                 <span aria-hidden="true">◈</span>
               </button>
@@ -109,7 +121,7 @@
           <span class="hero-cta-arrow" aria-hidden="true">→</span>
         </a>
         <p class="hero-cta-note">
-          Interactive fictional walkthrough · Meet Kit, review a sourced story &amp; test grounded twin recall · No sign-in or data collected
+          Short fictional walkthrough with Kit · Review a sourced story &amp; grounded twin recall · No sign-in, nothing stored
         </p>
       </div>
 
@@ -126,7 +138,7 @@
          EDITABLE PUBLIC DRAFT: Replace or refine paragraphs below
          with only the exact wording you explicitly approve.
          ============================================================ -->
-    <article class="section essay-section" aria-labelledby="section-why">
+    <article id="essay" class="section essay-section" aria-labelledby="section-why">
       <div class="section-label">
         <span class="roman">I</span>
         <span class="label-rule" aria-hidden="true"></span>
@@ -161,7 +173,7 @@
          SECTION II — The Original and the Reflection (~25% of page)
          Curiosity → Connection
          ============================================================ -->
-    <section class="section principles-section" aria-labelledby="section-reflection">
+    <section id="principles" class="section principles-section" aria-labelledby="section-reflection">
       <div class="section-label">
         <span class="roman">II</span>
         <span class="label-rule" aria-hidden="true"></span>
@@ -211,8 +223,12 @@
          SECTION III — Approach C Threshold (The 30% Conceptual Layer)
          "Look behind the glass" + 20-second fictional demo
          ============================================================ -->
-    <section class="section threshold-section" aria-labelledby="threshold-heading">
-      <h2 id="threshold-heading" class="visually-hidden">Behind the glass: how the experiment works</h2>
+    <section id="demo" class="section threshold-section" aria-labelledby="section-craft">
+      <div class="section-label">
+        <span class="roman">III</span>
+        <span class="label-rule" aria-hidden="true"></span>
+        <h2 id="section-craft">How the Craft Works</h2>
+      </div>
 
       <div class="threshold-invite">
         <div class="threshold-rule" aria-hidden="true"></div>
@@ -234,12 +250,6 @@
 
       <div id="behind-the-glass" class="glass-drawer" hidden>
         <div class="glass-drawer-inner">
-          <div class="section-label">
-            <span class="roman">III</span>
-            <span class="label-rule" aria-hidden="true"></span>
-            <h3>How the Craft Works</h3>
-          </div>
-
           <p class="drawer-lead">
             There is no single magic prompt behind this. Most of the work is quiet editorial discipline—separating raw conversation, tentative interpretation, and what a human has actually confirmed.
           </p>
@@ -323,19 +333,23 @@
                 <p class="result-question" id="result-question"></p>
               </div>
               <button type="button" class="demo-reset" id="btn-reset">
-                ↺ Reset &amp; try the other choice
+                <svg class="icon-reset" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 8a5 5 0 1 0 1.4-3.48L3 6"/>
+                  <path d="M3 2.75V6h3.25"/>
+                </svg>
+                <span>Reset &amp; try the other choice</span>
               </button>
             </div>
           </div>
 
           <div class="drawer-foot">
-            <span class="drawer-foot-note">This page uses static text only—no live AI sits behind this site. <a class="inline-founders-link" href="/founders/">Try the full fictional Founders Pilot →</a></span>
+            <span class="drawer-foot-note">This page uses static text only—no live AI sits behind this site. <a class="inline-founders-link" href="/founders/">Try the Founders Pilot — short fictional walkthrough (no sign-in, nothing stored) →</a></span>
             <button
               type="button"
               class="sigil-trigger drawer-sigil"
               data-note="unknowns"
               aria-label="Inspect quiet note on unknowns"
-              title="⟐"
+              title="Margin note III · On unknowns"
             >
               <span aria-hidden="true">⟐</span>
             </button>
@@ -360,6 +374,10 @@
           I’m still in the middle of discovering what this becomes. Maybe it turns into a finished autobiography. Maybe, years from now, it holds a carefully reviewed doorway my family can visit when they’re curious how I thought. Maybe, most immediately, it’s just an unusually honest mirror for the person standing in front of it today.
         </p>
 
+        <p>
+          For now, this site is an open notebook for friends, family, and curious readers—there are no accounts, mailing lists, or public sign-ups open yet.
+        </p>
+
         <p class="closing-question">
           If you had a quiet way to preserve not just what you did, but how you reasoned—what would you want to keep? And what do you wish you could still ask the people you love?
         </p>
@@ -380,7 +398,7 @@
           Public overview only. Private notes, working tools, and future family editions remain strictly separate from this site.
         </p>
         <p class="footer-founders-wrap">
-          <a class="footer-founders-link" href="/founders/">Try the fictional Founders Pilot →</a>
+          <a class="footer-founders-link" href="/founders/">Try the Founders Pilot — short fictional walkthrough (no sign-in, nothing stored) →</a>
         </p>
         <div class="footer-sigil-wrap">
           <button
@@ -388,7 +406,7 @@
             class="sigil-trigger footer-sigil"
             data-note="colophon"
             aria-label="Inspect colophon"
-            title="☉"
+            title="Margin note IV · Colophon"
           >
             <span aria-hidden="true">☉</span>
           </button>
@@ -419,7 +437,7 @@
           <span aria-hidden="true">×</span>
         </button>
       </div>
-      <h3 class="dialog-title" id="dialog-title"></h3>
+      <h3 class="dialog-title" id="dialog-title">Margin Note</h3>
       <div class="dialog-body" id="dialog-body"></div>
       <div class="dialog-foot">
         <button type="button" class="dialog-index-link" id="dialog-open-index" hidden>

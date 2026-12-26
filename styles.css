@@ -112,6 +112,45 @@ body {
 }
 
 /* ==========================================================================
+   MINIMAL TOP ANCHOR STRIP
+   ========================================================================== */
+
+.site-nav {
+  max-width: var(--measure);
+  margin: 0 auto 0.75rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--brass-hairline);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 1.35rem;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink-muted);
+  transition: color 220ms var(--ease-calm);
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: #e4be85;
+}
+
+.site-nav .site-nav-pilot {
+  color: var(--brass);
+}
+
+/* ==========================================================================
    HERO — Palindrome & Reflection Motif
    ========================================================================== */
 
@@ -306,9 +345,10 @@ body {
   font-weight: 400;
   line-height: 1.24;
   letter-spacing: -0.01em;
-  max-width: 34rem;
+  max-width: 36rem;
   margin: 0 0 1.4rem;
   color: var(--ink);
+  text-wrap: balance;
 }
 
 .hero-subhead {
@@ -316,8 +356,9 @@ body {
   font-weight: 300;
   line-height: 1.72;
   color: var(--ink-soft);
-  max-width: 36rem;
+  max-width: 39rem;
   margin: 0 0 1.9rem;
+  text-wrap: balance;
 }
 
 .hero-meta {
@@ -494,7 +535,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
+  gap: 0.65rem;
   min-height: 48px;
   padding: 0.78rem 1.75rem;
   background: rgba(200, 155, 94, 0.05);
@@ -515,8 +556,11 @@ body {
 }
 
 .threshold-btn-glyph {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
   color: var(--brass);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   transition: transform 320ms var(--ease-calm);
 }
 
@@ -860,6 +904,9 @@ body {
 
 .demo-reset {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   background: none;
   border: 0;
   padding: 0.4rem 0;
@@ -869,6 +916,11 @@ body {
   letter-spacing: 0.08em;
   color: var(--brass);
   cursor: pointer;
+}
+
+.icon-reset {
+  display: inline-block;
+  flex-shrink: 0;
 }
 
 .demo-reset:hover,
@@ -898,7 +950,9 @@ body {
 .drawer-sigil,
 .footer-sigil {
   font-size: 1rem;
-  opacity: 0.42;
+  opacity: 0.56;
+  border-radius: 50%;
+  border: 1px solid transparent;
 }
 
 .drawer-sigil:hover,
@@ -907,7 +961,9 @@ body {
 .footer-sigil:focus-visible {
   opacity: 1;
   color: #e4be85;
-  transform: scale(1.16);
+  border-color: rgba(200, 155, 94, 0.44);
+  background: rgba(200, 155, 94, 0.08);
+  transform: scale(1.08);
 }
 
 /* ==========================================================================
